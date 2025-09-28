@@ -1,0 +1,275 @@
+[gd_scene load_steps=16 format=3 uid="uid://vohggxopqyaa"]
+
+[ext_resource type="Script" uid="uid://bdsfb4p2xt54m" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="Script" uid="uid://dir15n1fxicyw" path="res://player.gd" id="2_7mycd"]
+[ext_resource type="Script" uid="uid://bvwys7kf670ld" path="res://UI/hud.gd" id="3_h2yge"]
+[ext_resource type="Texture2D" uid="uid://2irq6ae0mq86" path="res://assets/character/Screenshot_2025-09-28_101306-removebg-preview.png" id="3_kek77"]
+[ext_resource type="Script" uid="uid://r8h38vui65h5" path="res://Scenes/door.gd" id="5_lquwl"]
+[ext_resource type="Texture2D" uid="uid://cc12rn3ph6jip" path="res://assets/character/551808709_1564914938206374_5085974930586861574_n.png" id="6_7mycd"]
+[ext_resource type="Script" uid="uid://d38rjau3voe8s" path="res://bg.gd" id="8_5vw27"]
+[ext_resource type="Script" uid="uid://3eh3cahy8yqy" path="res://Scenes/barrier.gd" id="9_4c57u"]
+[ext_resource type="Texture2D" uid="uid://pjkphb7dinwr" path="res://assets/character/WhatsApp Image 2025-09-28 at 10.04.39_b6385903.jpg" id="9_kek77"]
+[ext_resource type="Texture2D" uid="uid://ckkbp43iqn5r" path="res://assets/character/Screenshot 2025-09-28 124041.png" id="10_4c57u"]
+[ext_resource type="Script" uid="uid://bmegjgfb7bnd4" path="res://barrier_2.gd" id="11_efxa6"]
+[ext_resource type="Script" uid="uid://e8dsc7gyelqv" path="res://end_screen.gd" id="12_dg77c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(28, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(81.5, 156.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_efxa6"]
+size = Vector2(19, 1425)
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_1bvp3")
+
+[node name="PLAYER" type="CharacterBody2D" parent="." groups=["PLAYER"]]
+script = ExtResource("2_7mycd")
+
+[node name="Sprite2D" type="Sprite2D" parent="PLAYER"]
+position = Vector2(340.16956, 184.27013)
+scale = Vector2(0.53733104, 0.52131164)
+texture = ExtResource("3_kek77")
+offset = Vector2(0.4, 0.4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PLAYER"]
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="HUDRoot" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_h2yge")
+
+[node name="SideGutters" type="MarginContainer" parent="HUD/HUDRoot"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MainRow" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters"]
+layout_mode = 2
+
+[node name="BodyPanel" type="PanelContainer" parent="HUD/HUDRoot/SideGutters/MainRow"]
+layout_mode = 2
+
+[node name="BodyVBox" type="VBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+text = "YOUR BODY"
+
+[node name="Row_LeftHand" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_LeftHand"]
+layout_mode = 2
+text = "LEFT HAND"
+
+[node name="Btn_LeftHand" type="Button" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_LeftHand"]
+layout_mode = 2
+text = "SACRIFICE"
+
+[node name="Row_RightHand" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_RightHand"]
+layout_mode = 2
+text = "RIGHT HAND"
+
+[node name="Btn_RightHand" type="Button" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_RightHand"]
+layout_mode = 2
+text = "SACRIFICE"
+
+[node name="Row_LeftLeg" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_LeftLeg"]
+layout_mode = 2
+text = "LEFT LEG"
+
+[node name="Btn_LeftLeg" type="Button" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_LeftLeg"]
+layout_mode = 2
+text = "SACRIFICE"
+
+[node name="Row_RightLeg" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_RightLeg"]
+layout_mode = 2
+text = "RIGHT LEG"
+
+[node name="Btn_RightLeg" type="Button" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_RightLeg"]
+layout_mode = 2
+text = "SACRIFICE"
+
+[node name="Row_LeftEye" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_LeftEye"]
+layout_mode = 2
+text = "LEFT EYE"
+
+[node name="Btn_LeftEye" type="Button" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_LeftEye"]
+layout_mode = 2
+text = "SACRIFICE"
+
+[node name="Row_RightEye" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_RightEye"]
+layout_mode = 2
+text = "RIGHT EYE"
+
+[node name="Btn_RightEye" type="Button" parent="HUD/HUDRoot/SideGutters/MainRow/BodyPanel/BodyVBox/Row_RightEye"]
+layout_mode = 2
+text = "SACRIFICE"
+
+[node name="ResourcesPanel" type="PanelContainer" parent="HUD/HUDRoot/SideGutters/MainRow"]
+layout_mode = 2
+
+[node name="ResVBox" type="VBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/ResourcesPanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/ResourcesPanel/ResVBox"]
+layout_mode = 2
+text = "KEY🔑"
+
+[node name="Row_Lockpicks" type="HBoxContainer" parent="HUD/HUDRoot/SideGutters/MainRow/ResourcesPanel/ResVBox"]
+layout_mode = 2
+
+[node name="Lbl_Lockpicks" type="Label" parent="HUD/HUDRoot/SideGutters/MainRow/ResourcesPanel/ResVBox/Row_Lockpicks"]
+layout_mode = 2
+text = "0"
+
+[node name="BottomBar" type="VBoxContainer" parent="HUD/HUDRoot"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -90.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="TopRow" type="HBoxContainer" parent="HUD/HUDRoot/BottomBar"]
+layout_mode = 2
+
+[node name="Lbl_HealthTitle" type="Label" parent="HUD/HUDRoot/BottomBar/TopRow"]
+layout_mode = 2
+text = "HEALTH"
+
+[node name="Spacer" type="Control" parent="HUD/HUDRoot/BottomBar/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_HealthPct" type="Label" parent="HUD/HUDRoot/BottomBar/TopRow"]
+layout_mode = 2
+text = "100%"
+horizontal_alignment = 2
+
+[node name="HealthBar" type="ProgressBar" parent="HUD/HUDRoot/BottomBar"]
+layout_mode = 2
+value = 100.0
+
+[node name="Lbl_InteractHint" type="Label" parent="HUD/HUDRoot/BottomBar"]
+visible = false
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="DOOR" type="Node2D" parent="."]
+script = ExtResource("5_lquwl")
+
+[node name="Sprite2D" type="Sprite2D" parent="DOOR"]
+z_index = 5
+position = Vector2(1015, 384)
+scale = Vector2(0.5833333, 0.5805555)
+texture = ExtResource("6_7mycd")
+
+[node name="WALL" type="StaticBody2D" parent="DOOR"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DOOR/WALL"]
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="TRIGGER" type="Area2D" parent="DOOR"]
+
+[node name="CollisionShape2D" type="Area2D" parent="DOOR/TRIGGER" groups=["Player"]]
+position = Vector2(0, 32)
+
+[node name="BG" type="Node2D" parent="."]
+script = ExtResource("8_5vw27")
+
+[node name="Sprite2D" type="Sprite2D" parent="BG"]
+texture = ExtResource("9_kek77")
+
+[node name="BARRIER_1" type="Node2D" parent="."]
+script = ExtResource("9_4c57u")
+
+[node name="Sprite2D" type="Sprite2D" parent="BARRIER_1"]
+z_index = 5
+position = Vector2(363, 62.75)
+scale = Vector2(0.58823466, 0.37541345)
+texture = ExtResource("10_4c57u")
+
+[node name="WALL" type="StaticBody2D" parent="BARRIER_1"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BARRIER_1/WALL"]
+position = Vector2(408.5, 160.5)
+shape = SubResource("RectangleShape2D_efxa6")
+
+[node name="BARRIER_2" type="Node2D" parent="."]
+script = ExtResource("11_efxa6")
+
+[node name="Sprite2D" type="Sprite2D" parent="BARRIER_2"]
+z_index = 5
+position = Vector2(713.25, 346)
+scale = Vector2(0.7941176, 1)
+texture = ExtResource("10_4c57u")
+
+[node name="WALL" type="StaticBody2D" parent="BARRIER_2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BARRIER_2/WALL"]
+position = Vector2(408.5, 160.5)
+shape = SubResource("RectangleShape2D_efxa6")
+
+[node name="END" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("12_dg77c")
+
+[node name="FADE" type="ColorRect" parent="END"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.01, 0.01, 0.01, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="END"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="END/VBoxContainer"]
+layout_mode = 2
+text = "YOU SURVIVED!"
+
+[node name="Label2" type="Label" parent="END/VBoxContainer"]
+layout_mode = 2
+text = "PRESS R TO RESTART
+"

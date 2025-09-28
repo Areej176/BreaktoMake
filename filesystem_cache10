@@ -1,0 +1,30 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1759055820
+barrier_2.gd::GDScript::3237325015419847199::1759053565::0::1::::<>Node2D<><>0<>0<><>::
+bg.gd::GDScript::9193722432047255748::1759040696::0::1::::<>Node2D<><>0<>0<><>::
+end_screen.gd::GDScript::349094290489986369::1759053565::0::1::::<>Control<><>0<>0<><>::
+hud_root.gd::GDScript::2127530635251643463::1758992019::0::1::::<>Control<><>0<>0<><>::
+icon.svg::CompressedTexture2D::3411706363186133365::1758953139::1758953162::1::::<><><>0<>0<>0f3bcc0ca897ec9f26f9cd0a9b423841<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main.gd::GDScript::2634452932545506438::1759054895::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::1503303089995711568::1759054895::0::1::::<><><>0<>0<><>::uid://bdsfb4p2xt54m::::res://main.gd<>uid://dir15n1fxicyw::::res://player.gd<>uid://bvwys7kf670ld::::res://ui/hud.gd<>uid://2irq6ae0mq86::::res://assets/character/Screenshot_2025-09-28_101306-removebg-preview.png<>uid://r8h38vui65h5::::res://scenes/door.gd<>uid://cc12rn3ph6jip::::res://assets/character/551808709_1564914938206374_5085974930586861574_n.png<>uid://d38rjau3voe8s::::res://bg.gd<>uid://3eh3cahy8yqy::::res://scenes/barrier.gd<>uid://pjkphb7dinwr::::res://assets/character/WhatsApp Image 2025-09-28 at 10.04.39_b6385903.jpg<>uid://ckkbp43iqn5r::::res://assets/character/Screenshot 2025-09-28 124041.png<>uid://bmegjgfb7bnd4::::res://barrier_2.gd<>uid://e8dsc7gyelqv::::res://end_screen.gd
+player.gd::GDScript::7757500160858350494::1759053566::0::1::::<>CharacterBody2D<><>0<>0<><>::
+scripts.gd::GDScript::4042290260249834663::1759041484::0::1::::<>Node2D<><>0<>0<><>::
+::res://assets/::1758958395
+::res://assets/character/::1759045442
+551808709_1564914938206374_5085974930586861574_n.png::CompressedTexture2D::4968563320319089163::1758999064::1758999067::1::::<><><>0<>0<>080ae497da2997986734b72fc543639a<>res://.godot/imported/551808709_1564914938206374_5085974930586861574_n.png-f5edc0e04d83c6ade02ca50acf1b48da.ctex::
+b4dbfc679d514932890fdf0b5f22e9dd.glb::PackedScene::7954940850986574028::1758989616::1758990001::1::::<><><>0<>0<>9921bb1db1d72fd36bc30358a5eed732<>res://.godot/imported/b4dbfc679d514932890fdf0b5f22e9dd.glb-7ce991f878184e2eb9c3edbbddb9af2f.scn::uid://ckl0wjcjxbynk::::res://assets/character/b4dbfc679d514932890fdf0b5f22e9dd_Image_0.png
+b4dbfc679d514932890fdf0b5f22e9dd_Image_0.png::CompressedTexture2D::5498995647585734972::1758989999::1758990002::1::::<><><>0<>0<>a227ca7d382248f10b5be4f58f8f9208<>res://.godot/imported/b4dbfc679d514932890fdf0b5f22e9dd_Image_0.png-1b460b5be94949c2b2d1d40ab565d514.s3tc.ctex::
+chatgpggt_picc-removebg-preview[1].png::CompressedTexture2D::6844408268720565959::1759004681::1759004684::1::::<><><>0<>0<>85424fa4874b94df0590ef45d42b9f06<>res://.godot/imported/chatgpggt_picc-removebg-preview[1].png-900bf6491952b2e8617b64d39c9261e0.ctex::
+chatgpggt_picc[1].jpg::CompressedTexture2D::4171565024135928177::1759004591::1759004601::1::::<><><>0<>0<>886737ed018741830ac9c4ff2fc7806a<>res://.godot/imported/chatgpggt_picc[1].jpg-b85552c72973266d0983531491279d7f.ctex::
+f7d04ac6-04d9-4976-b6a8-2fef0aa72dd3.png::CompressedTexture2D::2982371239859106509::1759005948::1759005955::1::::<><><>0<>0<>d18b2f8054826ee2923bc85038f8dda0<>res://.godot/imported/f7d04ac6-04d9-4976-b6a8-2fef0aa72dd3.png-55eeb1e8de88fb69c4d5e4c187d66716.ctex::
+Screenshot 2025-09-27 123910.png::CompressedTexture2D::6529149825241786166::1758958750::1758959720::1::::<><><>0<>0<>31db4617f8beb6044640dc8b9384147a<>res://.godot/imported/Screenshot 2025-09-27 123910.png-a0157838740a70bbf2de119ce2578363.ctex::
+Screenshot 2025-09-28 124041.png::CompressedTexture2D::161631254471339777::1759045241::1759045442::1::::<><><>0<>0<>764301ec40bba269c0b825e97531d044<>res://.godot/imported/Screenshot 2025-09-28 124041.png-76ee7a65c548696a353f519413e0c582.ctex::
+Screenshot_2025-09-28_101306-removebg-preview.png::CompressedTexture2D::1912676190278356657::1759036457::1759036493::1::::<><><>0<>0<>fd10b59687c8122fe4d02fec4371d6a1<>res://.godot/imported/Screenshot_2025-09-28_101306-removebg-preview.png-47417f2260aaee7853327736ddf22003.ctex::
+WhatsApp Image 2025-09-28 at 10.04.39_b6385903.jpg::CompressedTexture2D::1072046381859790049::1759035992::1759036119::1::::<><><>0<>0<>d0c93b2cb6cd9481d670115092f8bfd7<>res://.godot/imported/WhatsApp Image 2025-09-28 at 10.04.39_b6385903.jpg-ff591cfee634f466a3f198203c9fe7e0.ctex::
+::res://Scenes/::1759054565
+barrier.gd::GDScript::1974020259457993856::1759053565::0::1::::<>Node2D<><>0<>0<><>::
+door.gd::GDScript::1261811595541325500::1759054564::0::1::::<>Node2D<><>0<>0<><>::
+Door.tscn::PackedScene::876636699724923744::1758998924::0::1::::<><><>0<>0<><>::uid://r8h38vui65h5::::res://scenes/door.gd
+::res://Script/::1758956621
+::res://UI/::1759053565
+hud.gd::GDScript::3907293759262918765::1759053565::0::1::::<>Control<><>0<>0<><>::

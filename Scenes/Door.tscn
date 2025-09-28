@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://mqwcwudvs8im"]
+
+[ext_resource type="Script" uid="uid://r8h38vui65h5" path="res://scenes/door.gd" id="1_yfgsh"]
+
+[sub_resource type="Gradient" id="Gradient_1bvp3"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_lquwl"]
+gradient = SubResource("Gradient_1bvp3")
+width = 32
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(72, 99.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(142, 196)
+
+[node name="DOOR" type="Node2D"]
+script = ExtResource("1_yfgsh")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("GradientTexture2D_lquwl")
+
+[node name="WALL" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WALL"]
+position = Vector2(29, 353)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="TRIGGER" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TRIGGER"]
+position = Vector2(29, 353)
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="PROMPT" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
